@@ -1,7 +1,25 @@
-# İnalp Skills
+<p align="center">
+  <img src="skills/inalp-artifacts/assets/brand/inalp-ikon.png" alt="İnalp Akademi logo" width="160">
+</p>
 
-**Agent skills for İnalp Akademi.** Teach your AI assistant the project's look, language and
-hand-over habits, so the artifacts, posts and specs it makes come out on-brand the first time.
+<h1 align="center">İnalp Skills</h1>
+
+<p align="center">
+  Agent skills for İnalp Akademi.
+</p>
+
+<p align="center">
+  <a href="#skills">Skills</a> ·
+  <a href="#example-an-instagram-carousel">Example</a> ·
+  <a href="#whats-in-the-kit">Kit</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#use">Use</a> ·
+  <a href="#instructions-for-ai-agents">For AI agents</a> ·
+  <a href="#updating-the-kit-maintainer">Maintainer</a>
+</p>
+
+Teach your AI assistant the project's look, language and hand-over habits, so the artifacts,
+posts and specs it makes come out on-brand the first time.
 
 ## Skills
 
